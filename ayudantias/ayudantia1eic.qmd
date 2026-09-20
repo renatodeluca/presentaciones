@@ -1,0 +1,544 @@
+---
+title: "Estrategias de Investigación Cuantitativa"
+subtitle: "Unidades I y II: Naturaleza y Diseños"
+author: "Renato De Luca"
+institute: "Carrera de Sociología, Universidad de Chile"
+date: "today"
+format:
+  revealjs:
+    theme: [nato.scss]
+    transition: slide
+    background-transition: fade
+    slide-number: true
+    preview-links: auto
+    width: 1200
+    height: 800
+    margin: 0.1
+    footer: "Estrategias de Investigación Cuantitativa"
+    highlight-style: github
+editor: visual
+---
+
+
+## Contenidos
+
+- Unidad I: La naturaleza de la investigación cuantitativa
+- Unidad II: Diseños de investigación
+- Matriz de decisión para elegir diseño
+- Conclusiones y síntesis
+
+# Unidad 1: La naturaleza de la investigación cuantitativa
+
+
+## El punto de partida crítico
+
+### Problema social vs Problema de investigación
+
+**Problema social:** Situación que genera preocupación pública
+
+- Ejemplo: Aumento de campamentos en Chile
+
+---
+
+### Problema social vs Problema de investigación
+
+**Problema de investigación:** Pregunta específica, acotada, empírica
+
+- Ejemplo: ¿Qué factores explican el aumento de campamentos en la Región Metropolitana entre 2018 y 2025?
+
+---
+
+## El proceso de investigación cuantitativa
+::: {.incremental}
+1. Problema de investigación
+
+2. Hipótesis
+
+3. Diseño de investigación
+
+4. Operacionalización
+
+5. Selección del "lugar"
+
+6. Selección de encuestados
+
+7. Recogida de datos
+
+8. Tratamiento de datos
+
+9. Análisis de datos
+
+10. Resultados y conclusiones
+:::
+
+## Los 4 temas centrales de toda investigación cuantitativa
+
+1. **Medición**
+2. **Causalidad**
+3. **Generalización**
+4. **Replicabilidad**
+
+Estos atraviesan cualquier diseño cuantitativo que elijas
+
+---
+
+## 1. Medición
+
+¿Cómo transformamos conceptos abstractos en algo observable y medible?
+
+**Operacionalización:** Paso de concepto abstracto a variable medible
+
+**Variables independientes (VI):** La que "causa" o antecede
+
+**Variables dependientes (VD):** La que "recibe" el efecto que queremos estudiar
+
+### Ejemplo
+- VI: Género
+- VD: Trayectoria laboral
+
+---
+
+## 2. Causalidad
+
+¿Cómo establecemos que una variable produce un efecto en otra?
+
+### Condiciones necesarias para causalidad:
+
+1. **Temporalidad:** La causa debe anteceder al efecto
+2. **Asociación estadística:** Existe relación entre variables
+3. **No hay explicaciones alternativas:** Control de variables rivales
+
+### Tres nociones de causalidad:
+
+- Como asociación estable
+- Como efecto de una intervención
+- Como explicación de un proceso
+
+**Advertencia:** En sociología raramente podemos manipular variables
+
+---
+
+## 3. Generalización
+
+¿Podemos extender los resultados más allá de la muestra estudiada?
+
+**Población:** El universo total de casos al que queremos generalizar
+
+**Muestra:** Subconjunto de la población que efectivamente estudiamos
+
+**Validez externa:** Grado en que los hallazgos se generalizan
+
+### Depende de:
+
+- Muestreo probabilístico vs no probabilístico
+- Estadística descriptiva vs inferencial
+- Población de referencia (siempre limitada)
+
+---
+
+## 4. Replicabilidad
+
+¿Los resultados se sostienen si otro investigador repite el estudio?
+
+- Reducir influencia de sesgos del investigador
+- Reproducción como forma de evaluar confiabilidad
+- Solidez y calidad general de los resultados
+
+**Requiere:** Documentación clara y detallada de todos los pasos
+
+---
+
+## Información primaria vs secundaria
+
+| Aspecto | Primaria | Secundaria |
+|---------|----------|-----------|
+| Definición | Recolectada para fin específico | Ya existe, recolectada con otros fines |
+| Ejemplos | Encuestas, observación directa | Bases oficiales, registros administrativos |
+| Ventajas | Relevancia, control, actualidad | Menor costo, mayor rapidez |
+| Desventajas | Costoso, acceso a participantes | Falta de pertinencia, desactualizada |
+
+---
+
+## Limitaciones de la investigación cuantitativa
+
+**Riesgo de reduccionismo**
+- Simplificar fenómenos sociales complejos a variables medibles
+- Dejar fuera matices y contextos relevantes
+
+**Significados y procesos**
+- Menos apta para captar significados subjetivos y contextos profundos
+- Fortaleza de las metodologías cualitativas
+
+**Calidad del instrumento**
+- Los resultados dependen fuertemente de la validez y confiabilidad de la medición
+
+**Acceso a la población**
+- Dificultades para acceder a poblaciones o lograr muestras representativas
+- Limita generalización de resultados
+
+
+# UNIDAD II: DISEÑOS DE INVESTIGACIÓN
+
+---
+
+## ¿Qué es un diseño de investigación?
+
+**Marco de producción y análisis de datos**
+
+- Estructura que guía cómo ejecutamos el método
+- Decisión metodológica basada en:
+  - Qué tipo de relaciones causales queremos establecer
+  - Si queremos generalizar resultados
+  - Si queremos comprender un fenómeno en contexto específico
+  - Cómo evaluamos cambios temporales
+
+---
+
+## Matriz de decisión: Cuál diseño usar
+
+### ¿Qué quieres entender?
+
+**Causalidad** → Diseño Experimental
+
+**Correlación y asociación** → Diseño Transversal
+
+**Cambio en el tiempo** → Diseño Longitudinal
+
+**Comparación entre casos** → Diseño Comparativo
+
+**Profundidad en un caso singular** → Estudio de Caso
+
+---
+
+## 1. Diseños Transversales
+
+### "Una foto en el tiempo"
+
+**Definición:**
+Recopilación de datos en más de un caso, en un solo punto en el tiempo, para detectar patrones de asociación entre variables.
+
+### Características clave:
+
+- Múltiples casos (foco en variación)
+- Un solo momento temporal
+- Datos cuantitativos o cuantificables
+- Busca patrones de asociación
+- Sin orden temporal de datos
+
+---
+
+## Diseños Transversales: Validez
+
+**Replicabilidad:** Perfectamente posible si se especifican pasos y decisiones tomadas
+
+**Validez interna:** Débil. Sin orden temporal, hay ambigüedad en dirección causal. No puedo saber si X causa Y o Y causa X.
+
+**Validez externa:** Fuerte. Si las muestras fueron elegidas aleatoriamente.
+
+### Ejemplo:
+Encuesta a 500 trabajadores en un solo momento para examinar relación entre género y satisfacción laboral
+
+---
+
+## 2. Diseños Longitudinales
+
+### "Seguimiento en el tiempo"
+
+**Definición:**
+Extensión del diseño transversal que permite ordenamiento temporal de variables, reduciendo ambigüedad en dirección causal.
+
+**Foco:** En cambio social e identificación de inferencias causales a lo largo del tiempo
+
+---
+
+## Diseños Longitudinales: Tipos
+
+### Estudios panel
+
+- Misma muestra encuestada en al menos dos momentos
+- Permite distinguir efecto edad vs efecto cohorte
+
+### Estudios de cohorte
+
+- Cohorte completa o muestra (individuos que comparten característica)
+- Solo permite distinguir efecto edad
+
+**Ambos necesitan:** Criterios de inclusión y salida de los casos
+
+---
+
+## Diseños Longitudinales: Desafíos
+
+**Atrición de la muestra**
+- Participantes se retiran del estudio
+- Genera sesgo de salida
+- Afecta representatividad
+
+**Participación continua**
+- Posible condicionamiento de respuestas
+- Efecto de haber participado antes
+
+**Timing**
+- Falta de criterio para determinar cuándo hacer nuevas olas de recolección
+
+---
+
+## Diseños Longitudinales: Validez
+
+**Replicabilidad:** Posible si se consideran problemas de atrición
+
+**Validez interna:** Más fuerte que transversal porque incorporan temporalidad
+
+**Validez externa:** Fuerte si las muestras fueron elegidas aleatoriamente
+
+### Ejemplo:
+Tabla pobreza 1996-2001. Seguir mismos hogares permite ver movilidad social real, no solo cambios en agregados
+
+---
+
+## 3. Diseños Experimentales
+
+### "Manipular para demostrar causalidad"
+
+**Definición:**
+Conducir experimento implica manipular la variable independiente para determinar si tiene influencia en la variable dependiente.
+
+**Estructura:**
+Los sujetos son asignados en grupos experimentales (representan distintos niveles de VI) y un grupo de control.
+
+---
+
+## Diseños Experimentales: Proceso
+
+1. Población
+
+2. División aleatoria
+
+3. Grupo experimental (recibe intervención)
+
+4. Medir resultado
+
+5. Grupo control (sin intervención)
+
+6. Medir resultado
+
+7. **Comparar resultados entre grupos**
+
+
+---
+
+## Diseños Experimentales: Por qué es raro en sociología
+
+**Muchas variables no pueden ser manipulables:**
+
+- Género
+- Clase social
+- Etnia
+- Origen nacional
+- Orientación política
+- Trayectoria educativa
+
+**Más usado en:** Psicología social, estudios organizacionales, evaluación de políticas públicas
+
+---
+
+## Diseños Experimentales: Validez
+
+**Replicabilidad:** Posible pero no de manera exacta
+
+**Validez interna:** Fuerte. Fortaleza en establecimiento de causalidad.
+- Control experimental
+- Aleatorización
+- Grupo de control reduce explicaciones rivales
+
+**Validez externa:** Puede tener limitaciones para generalizar
+
+---
+
+## 4. Estudios de Caso
+
+### "Profundidad en lo singular"
+
+**Definición:**
+Diseño que consiste en análisis detallado e intensivo de un caso de estudio.
+
+### Ejemplos de casos:
+
+- Una comunidad
+- Una escuela
+- Una familia
+- Una organización
+- Un evento
+
+**Foco:** En examen intensivo del escenario o contexto
+
+---
+
+## Estudios de Caso: Características
+
+**Aproximación:** Pueden ser cualitativos, cuantitativos o mixtos
+
+**Clave diferenciadora:** El "caso" como foco de interés en primera instancia
+
+### Dos tipos de explicación:
+
+**Explicación idiográfica** (estudios de caso)
+- Descripción completa y única de un caso
+- Busca dilucidar características únicas
+
+**Explicación nomotética** (estudios transversales)
+- Comprensión generalizada de un caso
+- Busca conclusiones con independencia del tiempo o lugar
+
+---
+
+## 5. Diseños Comparativos
+
+### "Contrastar casos distintos"
+
+**Definición:**
+Comparar dos o más casos distintos y contrastantes usando los mismos métodos.
+
+### Características:
+
+- Tipos de casos: los ya señalados en estudios de caso
+- Datos: comúnmente de carácter transversal
+- Diseño típico: comparación cross-nacional o cross-cultural
+
+**Permite:** Determinar impacto de diferencias culturales e institucionales en un fenómeno dado
+
+---
+
+## Diseños Comparativos: Ejemplo
+
+Fertilidad: tasas de natalidad por mujer en distintos países (1891-2023)
+
+- Rusia
+- India
+- Suecia
+- Dinamarca
+- Kenya
+- Corea del Sur
+- Estados Unidos
+- China
+- España
+
+Muestra cómo contexto institucional y cultural molda fenómenos
+
+---
+
+## Síntesis comparativa de diseños
+
+| Diseño | ¿Busca? | Validez Interna | Validez Externa | Replicabilidad |
+|--------|---------|-----------------|-----------------|----------------|
+| Experimental | Causalidad | Fuerte | Limitada | Relativa |
+| Transversal | Asociación | Débil | Fuerte | Fuerte |
+| Longitudinal | Cambio temporal | Moderada-Fuerte | Fuerte | Relativa |
+| Estudio caso | Profundidad | Varía | Baja | Varía |
+| Comparativo | Comparación | Varía | Moderada | Moderada |
+
+---
+
+## Validez Interna
+
+**Pregunta clave:** ¿Puedo atribuir los resultados a la relación causal estudiada?
+
+**Componentes:**
+
+- Orden temporal claro
+- Control de variables alternativas
+- Eliminación de explicaciones rivales
+
+**Fortaleza:** Diseños experimentales
+
+---
+
+## Validez Externa
+
+**Pregunta clave:** ¿Puedo generalizar los resultados a otras poblaciones y contextos?
+
+**Componentes:**
+
+- Muestreo representativo
+- Realismo del contexto
+- Población de referencia definida
+
+**Fortaleza:** Diseños transversales con muestreo probabilístico
+
+---
+
+## Confiabilidad / Replicabilidad
+
+**Pregunta clave:** ¿Los resultados se sostienen si otro investigador repite el estudio?
+
+**Componentes:**
+
+- Especificar detalle de pasos y decisiones
+- Documentar procedimientos metodológicos
+- Reducir influencia de sesgos
+
+**Posible en:** Todos los diseños (con limitaciones según el caso)
+
+# SÍNTESIS FINAL
+
+---
+
+## Unidad I: La pregunta fundamental
+
+Antes de elegir diseño, debes tener claro:
+
+**¿Tengo un problema de investigación bien formulado?**
+- No confundir con tema general
+- Debe ser específico, acotado, empírico
+
+**¿Entiendo los 4 temas centrales?**
+- Medición: cómo operacionalizar conceptos
+- Causalidad: cómo establecer relaciones de causa
+- Generalización: cómo extender resultados
+- Replicabilidad: cómo asegurar confiabilidad
+
+**¿Reconozco limitaciones y sesgos?**
+- Limitaciones metodológicas inherentes
+- Sesgos del investigador
+- Críticas del feminismo de datos
+
+---
+
+## Unidad II: La decisión metodológica
+
+Una vez formulado tu problema:
+
+**¿Cuál es tu objetivo principal?**
+- Establecer causalidad
+- Encontrar correlaciones y asociaciones
+- Comparar casos sistemáticamente
+- Comprender cambios en el tiempo
+- Profundizar en un caso singular
+
+**¿Qué diseño se adecúa mejor?**
+- Experimental, Transversal, Longitudinal, Comparativo, Estudio de caso
+
+**¿Qué gano y qué pierdo?**
+- Trade-off entre validez interna y externa
+- Fortalezas y debilidades de cada diseño
+
+---
+
+## La regla de oro
+
+Ningún diseño es perfecto.
+
+El arte de la investigación está en:
+
+1. Reconocer claramente qué ganas con tu diseño
+2. Reconocer claramente qué pierdes
+3. Justificar por qué ese trade-off es aceptable para tu pregunta
+
+---
+
+## Referencias
+
+Bryman, A. (2012). Social Research Methods. Oxford University Press.
+
+Palma, J. (2026). Estrategias de Investigación Cuantitativa. Universidad de Chile.
+
