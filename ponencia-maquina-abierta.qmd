@@ -144,7 +144,6 @@ Simondon aporta tres herramientas:
 - **Llama:** licencia propia, no reconocida como abierta por la OSI; sin datos de entrenamiento
 - **OLMo:** pesos, datos, código y puntos de control bajo Apache 2.0 (Ai2, 2025); depende de Google Cloud y de financiamiento de la NSF y Nvidia
 
-<span class="pie">Ilustración conceptual, no estudio empírico. Valoraciones propias según los tres criterios; datos verificados a noviembre de 2026.</span>
 
 ## 10. Más allá del *governance fix* {.smaller}
 
