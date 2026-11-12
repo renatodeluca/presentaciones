@@ -1,0 +1,20 @@
+.reveal h2 { font-size: 1.6em; }
+
+.reveal .slide-logo { display: none !important; }
+.reveal:has(#title-slide.present) .slide-logo {
+  display: block !important;
+  position: fixed;
+  top: 28px;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  transform: translateX(-50%);
+  max-height: 5.5rem;
+  height: auto;
+  width: auto;
+  z-index: 5;
+}
+.reveal table { font-size: 0.8em; margin: 0 auto; }
+.reveal .columns img { max-width: 100%; height: auto; }
+.reveal .pie { font-size: 0.55em; color: #666; }
+.reveal .callout { font-size: 0.9em; }

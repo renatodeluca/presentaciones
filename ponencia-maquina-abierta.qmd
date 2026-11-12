@@ -1,0 +1,179 @@
+---
+title: "¿Quién gobierna la inteligencia artificial?"
+subtitle: "Arquitectura técnica, relaciones de propiedad y el horizonte de la máquina abierta"
+author: "Renato De Luca"
+date: "11-13-2026"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    width: 1280
+    height: 720
+    footer: "Mesa: Gobernanza e IA"
+    logo: facso.jpg
+    css: styles.css
+---
+
+## Índice {.smaller}
+
+::: incremental
+1. El problema: cómo se gobierna la IA y qué promete la apertura
+2. El marco: la filosofía de la técnica de Simondon
+3. Un límite del marco y cómo complementarlo
+4. Tres criterios y un contraste ilustrativo
+:::
+
+## 1. Gobernar la IA: ¿gestionar riesgos o discutir fines? {.smaller}
+
+::: incremental
+- ***Governance fix*:** responder con soluciones acotadas a los riesgos inmediatos, sin preguntar para qué se desarrolla la tecnología ni quién define ese propósito. La política se reduce a administración y la ciudadanía queda en un rol pasivo (Ulnicane, 2025)
+- **Respuesta al fix:** abrir los modelos. Pero el ***openwashing*** presenta como abierto lo que solo lo es en apariencia: se publican los pesos, no el cómputo, los datos ni las plataformas (Widder, Whittaker y West, 2024)
+- **¿Regulamos o transformamos?** ¿Basta con regular la IA o hay que transformar las relaciones de propiedad y control sobre los recursos que la hacen posible? (Katz, 2026)
+:::
+
+## 1. La escala material: el caso de Estados Unidos {.smaller}
+
+::: {.columns}
+::: {.column width="50%"}
+![](image-11.jpg)
+:::
+::: {.column width="50%"}
+![](image-6.jpg)
+
+<span class="pie">Fuente: Van Nieuwerburgh (2026)</span>
+:::
+:::
+
+- Inversión estimada de cinco grandes empresas hasta 2029: **~4,2 billones de dólares** (Roberts, 2026b)
+
+**Pregunta:** ¿quién controla esos recursos y quién decide sobre sus usos?
+
+## 2. Por qué Simondon {.smaller}
+
+**Hipótesis de trabajo:** tratar un sistema de IA como un **objeto técnico con génesis** (datos, entrenamiento, cómputo, despliegue), no como una identidad con la máquina industrial.
+
+- Hay precedentes: Aires (2025) usa la **tecnicidad y la individuación** para analizar la operación técnica de las redes neuronales profundas
+- Aquí el desplazamiento es político: ¿qué implica esto para su gobernanza?
+
+Simondon aporta tres herramientas:
+
+1. Un **criterio de apertura**: la máquina abierta
+2. Una **crítica de la tecnocracia**: el secreto negativo
+3. Un **concepto de gobierno**: acto de gobierno y juicio político
+
+<span class="pie">Simondon (2007); Heredia (2020)</span>
+
+## 3. Tecnocracia y secreto negativo {.smaller}
+
+- **Tecnocracia:** no es el poder de los técnicos, sino la técnica al servicio de la voluntad de dominio (Heredia, 2020)
+- **Ideal del automatismo:** la máquina cerrada, autónoma, que prescinde de la intervención humana
+- **Secreto negativo:** el saber técnico se reserva a ciertos grupos y se separa a quienes comprenden de quienes quedan excluidos
+- **Alienación técnica:** separación entre la sociedad y el conocimiento sobre los objetos técnicos que forman parte de su realidad
+
+*Ejemplo:* una persona recibe un «no» a su solicitud de préstamo sin poder comprender los criterios técnicos que lo produjeron.
+
+<span class="pie">Simondon (2007); Heredia (2020)</span>
+
+## 4. Autómata cerrado vs. máquina abierta {.smaller}
+
+| Autómata cerrado | Máquina abierta |
+|:--|:--|
+| Busca sustituir al humano | Conserva un **margen de indeterminación** |
+| Objeto terminado | **Génesis técnica continua** |
+| Saber sustraído del debate público | El humano la interpreta, repara y ajusta |
+
+**La máquina abierta no es simplemente accesible: es la que se puede comprender, intervenir y transformar.**
+
+<span class="pie">Simondon (2007)</span>
+
+## 5. La falsa máquina abierta {.smaller}
+
+- Pesos liberados + datos, trabajo, herramientas e **infraestructura** en manos privadas = ***falsa máquina abierta***
+- Se abre una parte del modelo, no las condiciones que permiten intervenir en su desarrollo
+
+. . .
+
+**El límite de Simondon:** su crítica de la alienación se concentra en la relación entre sociedad y objetos técnicos, pero no ubica la propiedad como centro (Heredia, 2020). Hay que preguntar también, desde la crítica marxista: *¿quién posee y controla la infraestructura que hace posible la intervención?*
+
+- IA socializada pero técnicamente cerrada: reproduce la alienación técnica
+- IA técnicamente abierta pero con infraestructura privada: restringe la intervención colectiva
+
+::: {.callout-important appearance="minimal"}
+**Apertura técnica y propiedad son condiciones necesarias, pero no equivalentes.**
+:::
+
+## 6. Acto de gobierno frente a la regulación homeostática {.smaller}
+
+- **Regulación homeostática:** corrige los desajustes para conservar el equilibrio y el funcionamiento del sistema
+- **Acto de gobierno:** parte de los equilibrios existentes, pero los excede; inventa nuevas soluciones y formas de organización para mantener abierta la posibilidad de transformación (Bardin y Ferrari, 2022)
+
+| | Regulación homeostática | Acto de gobierno |
+|:--|:--|:--|
+| **IA en educación** | Detectores de IA y prohibiciones para conservar la evaluación tradicional | Preguntar qué significa aprender y evaluar, e inventar nuevas formas de enseñanza |
+
+- Aplicado a la IA: no basta con supervisar riesgos; hay que intervenir en la **dirección del desarrollo** y crear condiciones para otras formas de organización sociotécnica
+
+<span class="pie">Simondon (2007); Heredia (2020); Bardin y Ferrari (2022); Ulnicane (2025)</span>
+
+## 7. Juicio político y cultura técnica {.smaller}
+
+- **Juicio político:** articula **justicia** (dignidad, equidad social) y **justeza** (rigor técnico y funcional), sin separarlas
+- **Cultura técnica:** condición para ese juicio; que la ciudadanía comprenda los sistemas, discuta sus criterios y participe en su orientación
+- **Dimensión material:** en la IA, la justeza incluye consumo energético, uso de agua y condiciones laborales (Domínguez et al.)
+
+<span class="pie">Simondon (2007); Heredia (2020)</span>
+
+## 8. Tres criterios: una propuesta preliminar {.smaller}
+
+1. **Apertura a la intervención y reparación**
+   *Origen: máquina abierta.* Auditar, modificar y reconfigurar modelos, datos e infraestructura
+2. **Acceso al conocimiento técnico**
+   *Origen: secreto negativo y cultura técnica.* Capacidad colectiva real de comprender los sistemas y discutir sus decisiones
+3. **Incidencia democrática sobre el diseño y la propiedad**
+   *Origen: acto de gobierno y juicio político.* Decidir sobre quién controla la infraestructura, cómo se desarrolla y con qué propósitos
+
+## 9. Contraste ilustrativo {.smaller}
+
+| Criterio | Propietarios (API) | «Abierto» corporativo (Llama) | Totalmente abierto (OLMo) |
+|:--|:-:|:-:|:-:|
+| 1. Intervención | Nula o muy baja | Parcial: solo pesos | Alta: pesos, datos, código |
+| 2. Saber técnico | Nulo o muy bajo | Limitado: sin datos | Alto |
+| 3. Propiedad y diseño | Nula o muy baja | Restricciones importantes | Parcial: cómputo externo |
+
+- **Llama:** licencia propia, no reconocida como abierta por la OSI; sin datos de entrenamiento
+- **OLMo:** pesos, datos, código y puntos de control bajo Apache 2.0 (Ai2, 2025); depende de Google Cloud y de financiamiento de la NSF y Nvidia
+
+<span class="pie">Ilustración conceptual, no estudio empírico. Valoraciones propias según los tres criterios; datos verificados a noviembre de 2026.</span>
+
+## 10. Más allá del *governance fix* {.smaller}
+
+- No más regulación de riesgos, sino un **acto de gobierno inventivo**: intervenir democráticamente en las condiciones técnicas y materiales del desarrollo de la IA
+- Control democrático sobre la infraestructura **+** apertura técnica efectiva
+- **Pregunta abierta:** ¿bajo qué formas podría organizarse ese control democrático?
+
+. . .
+
+::: {.callout-tip appearance="minimal"}
+*Abrir los pesos de un modelo no basta para abrir una máquina.*
+:::
+
+## Referencias {.smaller .refs}
+
+::: {.columns}
+::: {.column width="50%"}
+- Aires, S. (2025). On the individuation of complex computational models: Gilbert Simondon and the technicity of AI. *AI & Society*, 40, 3109-3122. https://doi.org/10.1007/s00146-024-02152-2
+- Bardin, A. y Ferrari, M. (2022). Governing progress: From cybernetic homeostasis to Simondon's politics of metastability. *The Sociological Review*, 70(2), 248-263. https://doi.org/10.1177/00380261221084426
+- Heredia, J. (2020). Elementos para pensar el problema de la tecnocracia en Gilbert Simondon. *Isegoría*, (63), 507-524.
+- Katz, C. (2026, 19 oct.). ¿Regular o socializar la IA? *Rebelión*.
+
+:::
+::: {.column width="50%"}
+- Open Source Initiative. *Meta's LLaMa license is still not Open Source*.
+- Roberts, M. (2026b, 26 sep.). IA: la mayor apuesta económica en la historia de los Estados Unidos. *Sin Permiso*.
+- Simondon, G. (2007). *El modo de existencia de los objetos técnicos*. Prometeo.
+- Ulnicane, I. (2025). Governance fix? *Policy and Society*, 44(1), 70-84.
+- Van Nieuwerburgh, S. (2026). Financing the AI buildout.
+- Widder, D., Whittaker, M. y West, S. (2024). Why 'open' AI systems are actually closed. *Nature*, 635(8040), 827-833.
+:::
+:::
